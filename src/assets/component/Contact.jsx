@@ -7,7 +7,7 @@ export default function Contact() {
       <h1>Contact</h1>
 
       <h2>📞 Phone</h2>
-      <p>+91 - 943333221177</p>
+      <p>+91 - 9433221177</p>
 
       <h2>📧 Email</h2>
       <p>rgobi094@gmail.com</p>
