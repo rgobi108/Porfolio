@@ -10,6 +10,8 @@ export default function Header() {
       <div className="text">
         <h2>GOBI R</h2>
         <p>FullStack Developer</p>
+        <h1>Hi, I'm Gobi R</h1>
+<p>Java Full Stack Developer | Spring Boot | React</p>
         <p>
           Enthusiastic Java Developer with strong knowledge of Java, SQL, and web technologies.
           Skilled in building practical applications and eager to learn and grow in a professional environment.
